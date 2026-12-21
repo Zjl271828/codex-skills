@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Translation"
+  short_description: "将英文论文逐段译为中文，保留图表公式，在原目录生成英汉对照 PDF"
+  default_prompt: "请用 $paper-translation 把这篇论文译成英文原段在上、中文译文在下的对照 PDF，保存到原文件夹。"

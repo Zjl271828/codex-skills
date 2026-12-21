@@ -1,0 +1,4 @@
+interface:
+  display_name: "paper interpretation"
+  short_description: "用中文解读学术论文，核对发表版本，梳理方法、实验结果与研究启发"
+  default_prompt: "请用 $paper-interpretation 解读这篇论文的基本信息、核心方法和实验结果，并给出引用格式与精读建议。"
