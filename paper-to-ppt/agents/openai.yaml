@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper to PPT"
+  short_description: "Build research decks with slide-by-slide review"
+  default_prompt: "用 $paper-to-ppt 把附上的论文或实验材料做成可编辑的组会 PPT。"
